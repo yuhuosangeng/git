@@ -1,0 +1,66 @@
+# === 操作系统 ===
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Linux
+*~
+.directory
+
+# === IDE / 编辑器 ===
+.idea/
+.vscode/
+*.swp
+*.swo
+*.sublime-*
+
+# === 依赖 & 构建 ===
+node_modules/
+vendor/
+dist/
+build/
+target/
+
+# === Python ===
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+
+# === Java ===
+*.class
+*.jar
+
+# === 编译产物 ===
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.dylib
+
+# === 环境变量 & 密钥 ===
+.env
+.env.*
+*.key
+*.pem
+secrets/
+
+# === 日志 & 缓存 ===
+*.log
+*.tmp
+.cache/
+
+# === 压缩包 ===
+*.zip
+*.tar.gz
+*.rar
+*.7z
